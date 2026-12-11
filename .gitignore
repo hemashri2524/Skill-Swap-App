@@ -1,0 +1,14 @@
+# Compiled outputs
+out/
+*.class
+*.jar
+
+# Runtime database
+data/
+
+# IDE & OS metadata
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
